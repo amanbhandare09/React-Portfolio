@@ -89,7 +89,7 @@ export const HeroSection = () => {
               transition={{ delay: 0.4 }}
             >
               <Sparkles className="h-4 w-4" />
-              Full Stack Developer
+              Software Developer
             </motion.div>
           </motion.div>
 
@@ -102,7 +102,7 @@ export const HeroSection = () => {
               className="text-primary inline-block ml-3 relative"
               variants={itemVariants}
             >
-              Sahil
+              Aman
               <motion.span 
                 className="absolute -bottom-2 left-0 h-1 bg-primary w-full"
                 initial={{ scaleX: 0 }}
@@ -144,7 +144,7 @@ export const HeroSection = () => {
               whileTap={{ scale: 0.95 }}
             >
               <span className="relative z-10 flex items-center gap-2">
-                Let's Connect 
+                Let's Connect!
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="h-5 w-5">
                   <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
                 </svg>
@@ -161,11 +161,11 @@ export const HeroSection = () => {
         variants={floatingVariants}
         animate="float"
       >
-        {['React', 'Node.js', 'TypeScript', 'Java', 'MongoDB'].map((tech, i) => (
+        {['Full-Stack Web Applications', 'Software Development', 'Java Springboot', 'Blockchain Smart Contracts', 'Database Management'].map((tech, i) => (
           <motion.div 
             key={tech}
             className="px-4 py-2 bg-background/80 backdrop-blur-sm border rounded-full text-sm shadow-sm"
-            initial={{ x: -20, opacity: 0 }}
+            initial={{ x: -40, opacity: 0 }}
             animate={{ x: 0, opacity: 1 }}
             transition={{ delay: 1 + i * 0.1 }}
           >
@@ -179,11 +179,11 @@ export const HeroSection = () => {
         variants={floatingVariants}
         animate="float"
       >
-        {['Express', 'Next.js', 'PostgreSQL', 'Tailwind', 'Docker'].map((tech, i) => (
+        {['Backend Development', 'SaaS Solutions', 'MVC Architecture', 'Embedded Software', 'Robotics & AI'].map((tech, i) => (
           <motion.div 
             key={tech}
             className="px-4 py-2 bg-background/80 backdrop-blur-sm border rounded-full text-sm shadow-sm"
-            initial={{ x: 20, opacity: 0 }}
+            initial={{ x: 40, opacity: 0 }}
             animate={{ x: 0, opacity: 1 }}
             transition={{ delay: 1.2 + i * 0.1 }}
           >

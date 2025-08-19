@@ -28,7 +28,7 @@ export const AboutSection = () => {
               <div className="flex flex-col sm:flex-row sm:items-center gap-4 mb-6">
                 <div className="relative w-16 h-16 rounded-full overflow-hidden border-2 border-primary/30 transition-all duration-300 group-hover:border-primary/50 group-hover:scale-110 mx-auto sm:mx-0">
                   <img
-                    src="/profile-logo.png"
+                    src="/profile-logo.jpg"
                     alt="Profile Picture"
                     className="w-full h-full object-cover"
                   />
@@ -48,12 +48,12 @@ export const AboutSection = () => {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 md:gap-4">
                   <div className="bg-background p-3 sm:p-4 rounded-lg border border-muted transition-all duration-300 hover:border-primary/50 hover:shadow-md hover:scale-[1.02]">
-                    <h4 className="text-sm sm:text-base font-semibold text-primary transition-colors duration-300 hover:text-primary/80">Frontend</h4>
-                    <p className="text-xs sm:text-sm text-muted-foreground transition-colors duration-300 hover:text-foreground/80">React, Next.js, Tailwind</p>
+                    <h4 className="text-sm sm:text-base font-semibold text-primary transition-colors duration-300 hover:text-primary/80">Languages</h4>
+                    <p className="text-xs sm:text-sm text-muted-foreground transition-colors duration-300 hover:text-foreground/80">Java, Python, TypeScript</p>
                   </div>
                   <div className="bg-background p-3 sm:p-4 rounded-lg border border-muted transition-all duration-300 hover:border-primary/50 hover:shadow-md hover:scale-[1.02]">
-                    <h4 className="text-sm sm:text-base font-semibold text-primary transition-colors duration-300 hover:text-primary/80">Backend</h4>
-                    <p className="text-xs sm:text-sm text-muted-foreground transition-colors duration-300 hover:text-foreground/80">Node.js, Express, Java</p>
+                    <h4 className="text-sm sm:text-base font-semibold text-primary transition-colors duration-300 hover:text-primary/80">Full-Stack</h4>
+                    <p className="text-xs sm:text-sm text-muted-foreground transition-colors duration-300 hover:text-foreground/80">Node.js, React.js, Java-Spring</p>
                   </div>
                 </div>
 
@@ -66,7 +66,7 @@ export const AboutSection = () => {
                   </a>
 
                   <a
-                    href="/md sahil full stack resume.pdf"
+                    href="/Aman full stack resume.pdf"
                     className="px-4 py-2 sm:px-6 sm:py-3 rounded-lg border border-muted hover:bg-muted/50 transition-all duration-300 flex items-center justify-center gap-2 hover:shadow-md hover:scale-[1.02] active:scale-95 text-sm sm:text-base"
                     download
                   >

@@ -171,7 +171,7 @@ export const ProjectsSection = () => {
             viewport={{ once: true }}
           >
             <div className="w-8 md:w-12 h-px bg-primary/50"></div>
-            PROJECT PORTFOLIO
+            PORTFOLIO
             <div className="w-8 md:w-12 h-px bg-primary/50"></div>
           </motion.span>
           
@@ -183,9 +183,9 @@ export const ProjectsSection = () => {
             viewport={{ once: true }}
           >
             <span className="bg-clip-text text-transparent bg-gradient-to-r from-foreground to-foreground/70">
-              Selected </span>
+              My </span>
             <span className="bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary">
-              Works
+              Projects
             </span>
           </motion.h2>
           
@@ -196,7 +196,7 @@ export const ProjectsSection = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             viewport={{ once: true }}
           >
-            A curated collection of my most impactful digital solutions, blending innovative design with robust functionality.
+            A curated collection of my personal/group projects and Work.
           </motion.p>
         </motion.div>
 
